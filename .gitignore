@@ -1,0 +1,18 @@
+# Entornos virtuales
+entorno_ia/
+venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Datasets pesados (No subas tus 10,000 imágenes)
+dataset_final/
+
+# Archivos de modelo preentrenado base (MediaPipe lo descarga solo)
+pose_landmarker_lite.task
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
