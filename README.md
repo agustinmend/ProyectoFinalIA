@@ -12,8 +12,8 @@
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/tu-repositorio.git
-cd tu-repositorio
+git clone https://github.com/agustinmend/ProyectoFinalIA
+cd ProyectoFinalIA
 ```
 
 ### 2. Crear y activar el entorno virtual
@@ -44,25 +44,13 @@ pip install -r requirements.txt
 
 # 🚀 Ejecución del Sistema
 
-El flujo de trabajo requiere ejecutar los scripts en orden estricto.  
-Asegúrate de tener el entorno virtual activado antes de iniciar.
+El flujo de trabajo original consta de tres fases, pero para facilitar su despliegue, la base de datos vectorial (dataset_vectores.csv) ya viene incluida en el repositorio. Puedes omitir la fase de extracción visual e iniciar directamente desde el entrenamiento del modelo.
 
 ---
 
 ## Paso 1: Extracción de Vectores
 
-Procesa las imágenes locales y genera la base de datos estructural:
-
-```
-dataset_vectores.csv
-```
-
-Ejecutar:
-
-```bash
-python 1_extraer_vectores.py
-```
-
+Este script (1_extraer_vectores.py) documenta cómo se aislaron las 33 coordenadas espaciales de las imágenes crudas usando MediaPipe. No es necesario ejecutarlo, ya que su salida (dataset_vectores.csv) ya está disponible en la raíz del proyecto.
 ---
 
 ## Paso 2: Entrenamiento del MLP
